@@ -1,0 +1,25 @@
+[project]
+name = "nq-coursework"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.4",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "notebook>=7.6.3",
+    "numpy>=2.5.3",
+    "optuna>=5.1.0",
+    "pandas>=3.0.6",
+    "pandas-market-calendars>=5.4.0",
+    "plotly>=7.1.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+    "tensorboard",
+    "torch>=2.14.0",
+    "tqdm",
+    "xgboost>=3.4.1",
+    "yfinance>=1.7.0",
+]

@@ -1,0 +1,27 @@
+# Publish only the report workflow and the selected experiments.
+# Keep datasets, personal notes, other drafts and the local environment private.
+/*
+!/notebooks/
+!/nq_forecast/
+/notebooks/*
+!/notebooks/Drafts/
+/notebooks/Drafts/*
+/nq_forecast/*
+!/.gitignore
+!/README.md
+!/notebooks/00_data_preparation.ipynb
+!/notebooks/01_preliminary_analysis.ipynb
+!/notebooks/11_classical_models.ipynb
+!/notebooks/12b_relative_close_dct_tuning.ipynb
+!/notebooks/14_dct_fingerprint.ipynb
+!/notebooks/Drafts/03_attention_draft.ipynb
+!/notebooks/Drafts/07_candle_embeddings.ipynb
+!/notebooks/Drafts/08_candle_shape_tokens.ipynb
+!/notebooks/Drafts/09_attention_settings.ipynb
+!/notebooks/Drafts/17_event_transformer.ipynb
+!/notebooks/Drafts/README.md
+!/nq_forecast/README.md
+!/nq_forecast/__init__.py
+!/nq_forecast/model_v1.pt
+!/pyproject.toml
+!/uv.lock
